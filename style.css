@@ -1,0 +1,128 @@
+/* 🌈 Modern Shopping CRUD Design */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #fff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+/* 🧾 Input Form */
+.form {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  transition: transform 0.2s ease-in-out;
+}
+.form:hover { transform: translateY(-2px); }
+
+input {
+  padding: 10px;
+  border: 2px solid #ff7b54;
+  border-radius: 10px;
+  outline: none;
+  width: 180px;
+  transition: 0.3s;
+}
+input:focus {
+  border-color: #ffb347;
+  box-shadow: 0 0 8px #ffb347;
+}
+
+/* 🔍 Search Box */
+.search-box {
+  margin-bottom: 20px;
+}
+.search-box input {
+  width: 250px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 2px solid #ff7b54;
+  outline: none;
+  transition: 0.3s;
+}
+.search-box input:focus {
+  border-color: #ffb347;
+  box-shadow: 0 0 8px #ffb347;
+}
+
+/* 🧮 Table Styling */
+table {
+  width: 90%;
+  max-width: 800px;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+th {
+  background: #ff7b54;
+  color: #fff;
+  padding: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+td {
+  text-align: center;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95em;
+}
+tr:hover { background: #fff7f3; transition: 0.2s; }
+
+button {
+  background: #ff7b54;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+button:hover {
+  background: #ffb347;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+td button {
+  margin: 2px;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85em;
+}
+td button:first-child { background: #2196f3; }
+td button:first-child:hover { background: #42a5f5; }
+td button:last-child { background: #e53935; }
+td button:last-child:hover { background: #ef5350; }
+
+/* ✨ Responsive */
+@media (max-width: 600px) {
+  .form { flex-direction: column; align-items: center; }
+  input { width: 100%; }
+  table { width: 100%; font-size: 0.9em; }
+}
